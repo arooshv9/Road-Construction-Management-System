@@ -1,0 +1,19 @@
+# Ignore virtual environments
+myenv/
+venv/
+env/
+
+# Ignore system folders
+__MACOSX/
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore model and large output files
+outputs/
+*.h5
+*.keras
+*.jpg
+*.png
